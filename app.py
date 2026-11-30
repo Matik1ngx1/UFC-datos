@@ -10,9 +10,9 @@ st.set_page_config(page_title="Dashboard UFC 1994-2026", layout="wide")
 # 1. CARGA Y PREPARACIÓN DE DATOS (Organizado en funciones)
 # ---------------------------------------------------------
 @st.cache_data
-def cargar_y_limpiar_datos(ruta_csv):
+def cargar_y_limpiar_datos(ufc.csv):
     """Carga el CSV con ruta relativa, revisa duplicados/nulos y crea variables útiles."""
-    df = pd.read_csv(ruta_csv)
+    df = pd.read_csv(ufc.csv)
 
     # Eliminar filas completamente duplicadas si existen
     df = df.drop_duplicates()
